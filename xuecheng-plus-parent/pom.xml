@@ -63,17 +63,17 @@
 				<artifactId>lombok</artifactId>
 				<version>${org.projectlombok.version}</version>
 			</dependency>
-<!--			&lt;!&ndash; mapstruct 代码生成器，简化java bean之间的映射 &ndash;&gt;-->
-<!--			<dependency>-->
-<!--				<groupId>org.mapstruct</groupId>-->
-<!--				<artifactId>mapstruct-jdk8</artifactId>-->
-<!--				<version>${org.mapstruct.version}</version>-->
-<!--			</dependency>-->
-<!--			<dependency>-->
-<!--				<groupId>org.mapstruct</groupId>-->
-<!--				<artifactId>mapstruct-processor</artifactId>-->
-<!--				<version>${org.mapstruct.version}</version>-->
-<!--			</dependency>-->
+			<!-- mapstruct 代码生成器，简化java bean之间的映射 -->
+			<dependency>
+				<groupId>org.mapstruct</groupId>
+				<artifactId>mapstruct-jdk8</artifactId>
+				<version>${org.mapstruct.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>org.mapstruct</groupId>
+				<artifactId>mapstruct-processor</artifactId>
+				<version>${org.mapstruct.version}</version>
+			</dependency>
 			<dependency>
 				<groupId>io.swagger</groupId>
 				<artifactId>swagger-annotations</artifactId>
@@ -93,11 +93,11 @@
 				<version>${fastjson.version}</version>
 			</dependency>
 			<!-- druid 连接池管理 -->
-<!--			<dependency>-->
-<!--				<groupId>com.alibaba</groupId>-->
-<!--				<artifactId>druid-spring-boot-starter</artifactId>-->
-<!--				<version>${druid-spring-boot-starter.version}</version>-->
-<!--			</dependency>-->
+			<dependency>
+				<groupId>com.alibaba</groupId>
+				<artifactId>druid-spring-boot-starter</artifactId>
+				<version>${druid-spring-boot-starter.version}</version>
+			</dependency>
 
 			<!-- mySQL数据库驱动包管理 -->
 			<dependency>
@@ -106,18 +106,18 @@
 				<version>${mysql-connector-java.version}</version>
 			</dependency>
 			<!-- mybatis plus 集成Spring Boot启动器 -->
-<!--			<dependency>-->
-<!--				<groupId>com.baomidou</groupId>-->
-<!--				<artifactId>mybatis-plus-boot-starter</artifactId>-->
-<!--				<version>${mybatis-plus-boot-starter.version}</version>-->
-<!--			</dependency>-->
+			<dependency>
+				<groupId>com.baomidou</groupId>
+				<artifactId>mybatis-plus-boot-starter</artifactId>
+				<version>${mybatis-plus-boot-starter.version}</version>
+			</dependency>
 
-<!--			&lt;!&ndash; mybatis plus 代码生成器 &ndash;&gt;-->
-<!--			<dependency>-->
-<!--				<groupId>com.baomidou</groupId>-->
-<!--				<artifactId>mybatis-plus-generator</artifactId>-->
-<!--				<version>${mybatis-plus-boot-starter.version}</version>-->
-<!--			</dependency>-->
+			<!-- mybatis plus 代码生成器 -->
+			<dependency>
+				<groupId>com.baomidou</groupId>
+				<artifactId>mybatis-plus-generator</artifactId>
+				<version>${mybatis-plus-boot-starter.version}</version>
+			</dependency>
 
 			<!-- 工具类管理 -->
 			<dependency>
@@ -126,23 +126,23 @@
 				<version>${commons-lang.version}</version>
 			</dependency>
 			<!-- 分布式文件系统 minIO的客户端API包 -->
-<!--			<dependency>-->
-<!--				<groupId>io.minio</groupId>-->
-<!--				<artifactId>minio</artifactId>-->
-<!--				<version>${minio.version}</version>-->
-<!--			</dependency>-->
-<!--			&lt;!&ndash;google推荐的一套工具类库&ndash;&gt;-->
-<!--			<dependency>-->
-<!--				<groupId>com.google.guava</groupId>-->
-<!--				<artifactId>guava</artifactId>-->
-<!--				<version>25.0-jre</version>-->
-<!--			</dependency>-->
-<!--			&lt;!&ndash;分布式任务调度&ndash;&gt;-->
-<!--			<dependency>-->
-<!--				<groupId>com.xuxueli</groupId>-->
-<!--				<artifactId>xxl-job-core</artifactId>-->
-<!--				<version>${xxl-job-core.version}</version>-->
-<!--			</dependency>-->
+			<dependency>
+				<groupId>io.minio</groupId>
+				<artifactId>minio</artifactId>
+				<version>${minio.version}</version>
+			</dependency>
+			<!--google推荐的一套工具类库-->
+			<dependency>
+				<groupId>com.google.guava</groupId>
+				<artifactId>guava</artifactId>
+				<version>25.0-jre</version>
+			</dependency>
+			<!--分布式任务调度-->
+			<dependency>
+				<groupId>com.xuxueli</groupId>
+				<artifactId>xxl-job-core</artifactId>
+				<version>${xxl-job-core.version}</version>
+			</dependency>
 			<!--Spring boot单元测试-->
 			<dependency>
 				<groupId>org.springframework.boot</groupId>
@@ -156,34 +156,33 @@
 					</exclusion>
 				</exclusions>
 			</dependency>
-<!--			<dependency>-->
-<!--				<groupId>com.squareup.okhttp3</groupId>-->
-<!--				<artifactId>okhttp</artifactId>-->
-<!--				<version>${okhttp.version}</version>-->
-<!--			</dependency>-->
+			<dependency>
+				<groupId>com.squareup.okhttp3</groupId>
+				<artifactId>okhttp</artifactId>
+				<version>${okhttp.version}</version>
+			</dependency>
 			<dependency>
 				<groupId>org.apache.commons</groupId>
 				<artifactId>commons-lang3</artifactId>
 				<version>${commons-lang3.version}</version>
 			</dependency>
-<!--			<dependency>-->
-<!--				<groupId>com.spring4all</groupId>-->
-<!--				<artifactId>swagger-spring-boot-starter</artifactId>-->
-<!--				<version>${swagger-spring-boot-starter.version}</version>-->
-<!--			</dependency>-->
-<!--			<dependency>-->
-<!--				<groupId>org.elasticsearch.client</groupId>-->
-<!--				<artifactId>elasticsearch-rest-high-level-client</artifactId>-->
-<!--				<version>${elasticsearch.version}</version>-->
-<!--			</dependency>-->
+			<dependency>
+				<groupId>com.spring4all</groupId>
+				<artifactId>swagger-spring-boot-starter</artifactId>
+				<version>${swagger-spring-boot-starter.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>org.elasticsearch.client</groupId>
+				<artifactId>elasticsearch-rest-high-level-client</artifactId>
+				<version>${elasticsearch.version}</version>
+			</dependency>
 
-<!--			<dependency>-->
-<!--				<groupId>org.elasticsearch</groupId>-->
-<!--				<artifactId>elasticsearch</artifactId>-->
-<!--				<version>${elasticsearch.version}</version>-->
-<!--			</dependency>-->
+			<dependency>
+				<groupId>org.elasticsearch</groupId>
+				<artifactId>elasticsearch</artifactId>
+				<version>${elasticsearch.version}</version>
+			</dependency>
 		</dependencies>
-
 	</dependencyManagement>
 
 
