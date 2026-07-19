@@ -1,7 +1,7 @@
 package com.xuecheng.content;
 
 import com.xuecheng.content.mapper.CourseCategoryMapper;
-import com.xuecheng.model.dto.CourseCategoryTreeDto;
+import com.xuecheng.model.dto.CourseCategoryTreeDTO;
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
@@ -14,7 +14,7 @@ public class CourseCategoryMapperTests {
     CourseCategoryMapper courseCategoryMapper;
     @Test
     void testCourseCategoryMapper(){
-        List<CourseCategoryTreeDto> courseCategoryTreeDtos = courseCategoryMapper.selectTreeNodes("1");
-        System.out.println(courseCategoryTreeDtos);
+        List<CourseCategoryTreeDTO> courseCategoryTreeDTOS = courseCategoryMapper.selectTreeNodes("1");
+        System.out.println(courseCategoryTreeDTOS);
     }
 }

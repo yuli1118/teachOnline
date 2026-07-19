@@ -7,6 +7,6 @@ import java.io.Serializable;
 import java.util.List;
 
 @Data
-public class CourseCategoryTreeDto extends CourseCategory implements Serializable {
-    private List<CourseCategoryTreeDto> childrenTreeNodes;
+public class CourseCategoryTreeDTO extends CourseCategory implements Serializable {
+    private List<CourseCategoryTreeDTO> childrenTreeNodes;
 }

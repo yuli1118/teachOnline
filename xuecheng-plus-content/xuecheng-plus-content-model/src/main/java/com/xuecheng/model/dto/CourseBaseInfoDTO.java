@@ -6,7 +6,7 @@ import lombok.Data;
 
 
 @Data
-public class CourseBaseInfoDto extends CourseBase
+public class CourseBaseInfoDTO extends CourseBase
 {
 
     private static final long serialVersionUID = -1632850908594541641L;

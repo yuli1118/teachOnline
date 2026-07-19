@@ -1,7 +1,7 @@
 package com.xuecheng.content.mapper;
 
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
-import com.xuecheng.model.dto.CourseCategoryTreeDto;
+import com.xuecheng.model.dto.CourseCategoryTreeDTO;
 import com.xuecheng.model.po.CourseCategory;
 
 import java.util.List;
@@ -16,5 +16,5 @@ import java.util.List;
  */
 public interface CourseCategoryMapper extends BaseMapper<CourseCategory> {
 
-    List<CourseCategoryTreeDto> selectTreeNodes(String id);
+    List<CourseCategoryTreeDTO> selectTreeNodes(String id);
 }

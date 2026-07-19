@@ -18,7 +18,7 @@
         id, name, label, parentid, is_show, orderby, is_leaf
     </sql>
 
-    <select id="selectTreeNodes"  resultType="com.xuecheng.model.dto.CourseCategoryTreeDto">
+    <select id="selectTreeNodes"  resultType="com.xuecheng.model.dto.CourseCategoryTreeDTO">
         with recursive t1 as (
             select *
             from course_category p

@@ -1,9 +1,9 @@
 package com.xuecheng.content.service;
 
-import com.xuecheng.model.dto.CourseCategoryTreeDto;
+import com.xuecheng.model.dto.CourseCategoryTreeDTO;
 
 import java.util.List;
 
 public interface CourseCategoryService {
-    List<CourseCategoryTreeDto> queryTreeNodes(String id);
+    List<CourseCategoryTreeDTO> queryTreeNodes(String id);
 }
