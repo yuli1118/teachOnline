@@ -4,6 +4,7 @@ import com.xuecheng.content.mapper.CourseCategoryMapper;
 import com.xuecheng.content.service.CourseCategoryService;
 import com.xuecheng.model.dto.CourseCategoryTreeDTO;
 import com.xuecheng.model.po.CourseCategory;
+import org.springframework.stereotype.Service;
 
 import javax.annotation.Resource;
 import java.util.ArrayList;
@@ -11,6 +12,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.stream.Collectors;
 
+@Service
 public class CourseCategoryServiceImpl implements CourseCategoryService {
     @Resource
     private CourseCategoryMapper courseCategoryMapper;
