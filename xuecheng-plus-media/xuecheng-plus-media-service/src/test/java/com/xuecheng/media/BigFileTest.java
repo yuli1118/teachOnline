@@ -16,12 +16,6 @@ import java.util.List;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
-/**
- * @author VectorX
- * @version V1.0
- * @description
- * @date 2024-04-11 15:56:25
- */
 public class BigFileTest
 {
     MinioClient minioClient = MinioClient

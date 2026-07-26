@@ -13,12 +13,7 @@ import org.springframework.web.multipart.MultipartFile;
 
 import java.io.File;
 
-/**
- * @author VectorX
- * @version V1.0
- * @description 大文件上传接口
- * @date 2024-04-11 17:03:52
- */
+
 @Api(value = "大文件上传接口",
      tags = "大文件上传接口")
 @RestController

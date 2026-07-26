@@ -5,6 +5,9 @@ import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
 
+/**
+ * @description: mp4视频处理工具类
+ */
 public class Mp4VideoUtil extends VideoUtil
 {
 

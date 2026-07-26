@@ -6,12 +6,7 @@ import java.util.concurrent.Executors;
 import java.util.concurrent.ScheduledExecutorService;
 import java.util.concurrent.TimeUnit;
 
-/**
- * @author VectorX
- * @version V1.0
- * @description
- * @date 2024-04-12 11:05:35
- */
+
 public class JobTest
 {
     public static void main(String[] agrs) {

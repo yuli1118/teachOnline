@@ -43,7 +43,7 @@ public class MediaFilesController
     }
 
     @ApiOperation("上传图片")
-    @RequestMapping(value = "/upload/coursefile",
+    @PostMapping(value = "/upload/coursefile",
                     consumes = MediaType.MULTIPART_FORM_DATA_VALUE)
     public UploadFileResultDto upload(
             @RequestPart("filedata")
